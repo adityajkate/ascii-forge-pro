@@ -201,25 +201,3 @@ ASCII Forge Pro is designed for modern evergreen browsers.
 
 Web Worker and Canvas APIs are required. `createImageBitmap` is used when available for improved EXIF orientation handling.
 
-## Technical notes
-
-- Luminance uses the Rec. 709 coefficients: `0.2126 R + 0.7152 G + 0.0722 B`.
-- Auto-levels clips 0.2% of the histogram at both ends before stretching the remaining range.
-- CLAHE uses 8 Ã— 8 tiles with contrast limiting and redistributes clipped histogram mass locally.
-- Bilateral filtering preserves edges by weighting neighboring pixels by both spatial distance and luminance difference.
-- Unsharp masking uses a separable Gaussian blur, which is more controlled than a simple box blur.
-- Floydâ€“Steinberg dithering uses serpentine scanning to reduce directional artifacts.
-- Braille output uses Unicode Braille patterns beginning at `U+2800`.
-- PNG export measures the active monospace font to calculate character-cell dimensions.
-
-## License
-
-MIT License.
-
-Copyright (c) 2026
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files, to deal in the software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the software, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all copies or substantial portions of the software.
-
-THE SOFTWARE IS PROVIDED â€œAS ISâ€, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
